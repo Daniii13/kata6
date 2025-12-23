@@ -18,7 +18,7 @@ public class HistogramBuilder {
         this.movies = movies.filter(movie -> movie.year() >= 1900).filter(movie -> movie.year() <= 2000);
     }
 
-    public HistogramBuilder with(Stream<Movie> movies) {
+    public static HistogramBuilder with(Stream<Movie> movies) {
         if(movies == null) throw new NullPointerException("movies cannot be null");
         return new HistogramBuilder(movies);
     }
