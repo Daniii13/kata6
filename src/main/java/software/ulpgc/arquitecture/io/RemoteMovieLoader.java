@@ -1,6 +1,6 @@
-package software.ulpgc.io;
+package software.ulpgc.arquitecture.io;
 
-import software.ulpgc.model.Movie;
+import software.ulpgc.arquitecture.model.Movie;
 import software.ulpgc.application.TsvMovieParser;
 
 import java.io.*;

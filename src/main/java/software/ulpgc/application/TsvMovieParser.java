@@ -1,6 +1,6 @@
 package software.ulpgc.application;
 
-import software.ulpgc.model.Movie;
+import software.ulpgc.arquitecture.model.Movie;
 
 public class TsvMovieParser implements MovieParser {
     @Override

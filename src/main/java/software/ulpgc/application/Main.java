@@ -1,9 +1,9 @@
 package software.ulpgc.application;
 
-import software.ulpgc.io.RemoteMovieLoader;
-import software.ulpgc.model.Movie;
-import software.ulpgc.viewmodel.Histogram;
-import software.ulpgc.viewmodel.HistogramBuilder;
+import software.ulpgc.arquitecture.io.RemoteMovieLoader;
+import software.ulpgc.arquitecture.model.Movie;
+import software.ulpgc.arquitecture.viewmodel.Histogram;
+import software.ulpgc.arquitecture.viewmodel.HistogramBuilder;
 
 import java.util.List;
 
