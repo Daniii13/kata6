@@ -1,4 +1,4 @@
-package software.ulpgc.application;
+package software.ulpgc.application.stream;
 
 import software.ulpgc.arquitecture.io.Store;
 import software.ulpgc.arquitecture.model.Movie;

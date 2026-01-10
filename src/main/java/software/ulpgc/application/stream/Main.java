@@ -1,11 +1,12 @@
-package software.ulpgc.application;
+package software.ulpgc.application.stream;
 
 
+import software.ulpgc.application.Desktop;
+import software.ulpgc.application.MovieDeserializer;
 import software.ulpgc.arquitecture.model.Movie;
 import software.ulpgc.arquitecture.viewmodel.Histogram;
 import software.ulpgc.arquitecture.viewmodel.HistogramBuilder;
 
-import java.util.List;
 import java.util.stream.Stream;
 
 public class Main {

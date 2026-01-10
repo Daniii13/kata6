@@ -20,6 +20,13 @@
             <artifactId>jfreechart</artifactId>
             <version>1.5.3</version> <!-- Puedes usar una versión más reciente si lo deseas -->
         </dependency>
+
+        <dependency>
+            <groupId>org.xerial</groupId>
+            <artifactId>sqlite-jdbc</artifactId>
+            <version>3.45.0.0</version>
+        </dependency>
+
     </dependencies>
 
 </project>
